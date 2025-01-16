@@ -31,4 +31,4 @@ Some of the Deliverables include determining;
 * Model Implementation and Evaluation (kMeans Model)
 * result Discussion and Interpretation
 
-In the next section of this project, we will explain detailly what the workflow, implementation, challenges faced, results obtained, intepretation of results and suggestions for enhancements (recommendation). 
+In the next section of this project, we will explain detailly what the workflow, implementation, challenges faced, results obtained, intepretation of results and suggestions for enhancements (recommendations). 
