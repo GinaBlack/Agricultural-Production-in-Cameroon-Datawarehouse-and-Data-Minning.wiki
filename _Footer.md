@@ -12,5 +12,5 @@
 7. Beh Chu Nelson
 8. Bellah Lovette
 9. Bekono Akono
-
+10. Konings Akoko
 
